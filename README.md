@@ -1,0 +1,17 @@
+# Granthālaya
+
+**A library of Indic texts in the public domain.**
+
+*Granthālaya* (grantha "book" + ālaya "abode") is the everyday Sanskrit word for a library.
+
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+
+**Status: being assembled.** Every item is checked before it is listed here: the edition is confirmed against the title page and sampled pages of its scan, and its public-domain status is checked under Canadian law (every modern editor, translator and contributor died in 1971 or earlier), with its United States status noted.
+
+## What this library will hold
+
+1. **Akṣara Editions**: Sanskrit texts transcribed letter by letter from public-domain prints, free under CC BY 4.0. Index: https://github.com/CorySvensson/sanskrit-akshara-editions
+   - [Vijñānabhairava](https://github.com/CorySvensson/vijnanabhairava-1918), [Parātriṃśikā](https://github.com/CorySvensson/paratrimsika-1918), [Janmamaraṇavicāra](https://github.com/CorySvensson/janmamaranavicara-1918), [Amaraughaśāsana](https://github.com/CorySvensson/amaraughasasana-1918), [Tantravaṭadhānikā](https://github.com/CorySvensson/tantravatadhanika-1918), [Kāmakalāvilāsa](https://github.com/CorySvensson/kamakalavilasa-1918)
+2. **Public-domain texts hosted here**: earlier printed editions and translations, each with its edition, contributors, publication year and the year it entered the public domain.
+3. **Listed, not copied**: works still in copyright, with the year each enters the public domain.
+4. **Linked, not copied**: licensed e-texts (for example GRETIL and Muktabodha), linked to their own sites under their own terms.
