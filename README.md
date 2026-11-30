@@ -4,7 +4,7 @@
 
 *Granthālaya* (grantha "book" + ālaya "abode") is the everyday Sanskrit word for a library.
 
-**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 **Status: being assembled.** Every item is checked before it is listed here: the edition is confirmed against the title page and sampled pages of its scan, and its public-domain status is checked under Canadian law (every modern editor, translator and contributor died in 1971 or earlier), with its United States status noted.
 
