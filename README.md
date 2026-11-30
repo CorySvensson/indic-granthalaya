@@ -15,3 +15,9 @@
 2. **Public-domain texts hosted here**: earlier printed editions and translations, each with its edition, contributors, publication year and the year it entered the public domain.
 3. **Listed, not copied**: works still in copyright, with the year each enters the public domain.
 4. **Linked, not copied**: licensed e-texts (for example GRETIL and Muktabodha), linked to their own sites under their own terms.
+
+## Related
+
+- [Akṣara Editions](https://github.com/CorySvensson/sanskrit-akshara-editions): verified Sanskrit texts, CC BY 4.0.
+- [Granthālaya](https://github.com/CorySvensson/indic-granthalaya): a library of Indic texts in the public domain.
+- [Indic Findings Register](https://github.com/CorySvensson/indic-findings-register): dated, evidence-based findings from these texts.
